@@ -1,0 +1,171 @@
+:root {
+  color: #e5e7eb;
+  background: #0f172a;
+  font-family: Inter, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#app {
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.layout {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header h1 {
+  margin: 0 0 8px 0;
+}
+
+.header p {
+  margin: 0;
+  color: #94a3b8;
+}
+
+.actions {
+  margin-top: 16px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  border: 1px solid #334155;
+  color: #e2e8f0;
+  background: #1e293b;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #273449;
+}
+
+.btn.primary {
+  border-color: #2563eb;
+}
+
+.btn.danger {
+  border-color: #dc2626;
+}
+
+.btn.small {
+  font-size: 12px;
+  padding: 6px 8px;
+}
+
+.grid {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+}
+
+.panel {
+  background: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.panel h2 {
+  margin-top: 0;
+}
+
+.runs,
+.events {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 420px;
+  overflow: auto;
+}
+
+.run-item,
+.event-item {
+  border: 1px solid #1f2937;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 8px;
+}
+
+.status-running {
+  border-left: 3px solid #f59e0b;
+}
+
+.status-completed {
+  border-left: 3px solid #10b981;
+}
+
+.status-failed {
+  border-left: 3px solid #ef4444;
+}
+
+.status-waiting_approval {
+  border-left: 3px solid #60a5fa;
+}
+
+.event-item.ok {
+  border-left: 3px solid #10b981;
+}
+
+.event-item.fail {
+  border-left: 3px solid #ef4444;
+}
+
+.badge {
+  font-size: 12px;
+  color: #93c5fd;
+}
+
+.json {
+  margin: 0;
+  max-height: 300px;
+  overflow: auto;
+  background: #0b1220;
+  border: 1px solid #1f2937;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.graph-nodes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.graph-node {
+  border: 1px solid #334155;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.graph-node.visited {
+  color: #d1fae5;
+  border-color: #10b981;
+  background: rgba(16, 185, 129, 0.15);
+}
+
+.actions-inline {
+  margin-top: 8px;
+  display: flex;
+  gap: 8px;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

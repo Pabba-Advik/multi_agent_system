@@ -1,0 +1,7 @@
+# Reference scaffold — pin versions for reproducibility
+langgraph>=0.2.55,<0.3
+langchain-core>=0.3.30,<0.4
+pydantic>=2.7.0,<3
+python-dotenv>=1.0.0,<2
+fastapi>=0.115.0,<1
+uvicorn[standard]>=0.30.0,<1
